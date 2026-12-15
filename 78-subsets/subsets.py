@@ -1,13 +1,13 @@
 class Solution:
     def subsets(self, nums: List[int]) -> List[List[int]]:
-        res = []
-        n = len(nums)
+        r=[]
+        n=len(nums)
 
         for i in range(2**n):
-            temp = []
+            thu=[]
             for j in range(n):
-                if i & (1 << j):
-                    temp.append(nums[j])
-            res.append(temp)
+                if i & (1<<j):
+                    thu.append(nums[j])
+            r.append(thu)
 
-        return res
+        return r
